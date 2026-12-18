@@ -1,0 +1,12 @@
+dataset
+dataset_ext
+results_*/
+*.log
+__pycache__/
+repo_draft.zip
+!results_ensemble/
+results_ensemble/*
+!results_ensemble/screening.csv
+!results_ensemble/
+results_ensemble/*
+!results_ensemble/screening.csv
